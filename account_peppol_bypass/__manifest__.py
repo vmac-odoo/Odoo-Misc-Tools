@@ -1,6 +1,6 @@
 {
     'name': 'Account Peppol Bypass',
-    'version': '16.0.1.0.0',
+    'version': '17.0.1.0.0',
     'category': 'Accounting/Accounting',
     'summary': 'Bypass Peppol network checks for local/testing purposes',
     'depends': ['account_peppol'],
