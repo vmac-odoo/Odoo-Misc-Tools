@@ -12,15 +12,7 @@ class ResPartner(models.Model):
             edi_identification, check_company=check_company, ubl_cii_format=ubl_cii_format
         )
 
-    def button_account_peppol_check_partner_endpoint(self):
+    def _get_peppol_verification_state(self, peppol_endpoint, peppol_eas, invoice_edi_format):
         if self.env['ir.config_parameter'].sudo().get_param('account_peppol_bypass.active'):
-            self.account_peppol_validity_last_check = fields.Date.context_today(self)
-            self.account_peppol_is_endpoint_valid = True
-            return False
-        return super().button_account_peppol_check_partner_endpoint()
-
-    def _compute_account_peppol_verification_label(self):
-        if self.env['ir.config_parameter'].sudo().get_param('account_peppol_bypass.active'):
-            self.account_peppol_verification_label = 'valid'
-        else:
-            super()._compute_account_peppol_verification_label()
+            return 'valid'
+        return super()._get_peppol_verification_state(peppol_endpoint, peppol_eas, invoice_edi_format)
