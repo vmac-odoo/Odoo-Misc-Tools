@@ -13,5 +13,6 @@
             'account_peppol_bypass/static/src/xml/systray_peppol_bypass.xml',
         ],
     },
+    'post_init_hook': 'post_init_hook',
     'license': 'LGPL-3',
 }
