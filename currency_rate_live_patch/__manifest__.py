@@ -3,7 +3,7 @@
     "version": "1.0",
     "category": "Accounting/Accounting",
     "description": """
-   *** USE EXCLUSIVELY FOR ODOO CUSTOMERS ON PREMISE ON V13.0 ***
+   *** USE EXCLUSIVELY FOR ODOO CUSTOMERS ON PREMISE ON V14.0.0 ***
 
     THIS PATCH IS A FIX FOR THE PROBLEM ON XE.COM WHILE FETCHING NEW VALUES OF THE CURRENCY
 
