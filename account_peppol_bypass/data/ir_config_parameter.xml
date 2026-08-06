@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<odoo>
-    <data noupdate="1">
-        <record id="peppol_bypass_active" model="ir.config_parameter">
-            <field name="key">account_peppol_bypass.active</field>
-            <field name="value"></field>
-        </record>
-    </data>
-</odoo>
